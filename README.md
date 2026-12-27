@@ -9,7 +9,7 @@ Developer based in the Netherlands, working mainly in **Rust**. I started on an 
 
 I run [Interchouette ITC](https://github.com/Interchouette-ITC), my freelance software studio: Rust-first systems, Wasm, desktop apps, MCP servers and AI tooling. The name is a French pun, *Internet, c'est chouette*: the Internet is a hoot 🦉. Hence [ITCy](https://github.com/Interchouette), our AI owl.
 
-It's 2027: ITCy writes code too, I write the specs and review the PRs, and we both lose arguments to the borrow checker.
+It's 2027: ITCy writes the code, I write the jokes. The bugs are still a team effort.
 
 <br clear="right" />
 
