@@ -36,4 +36,4 @@ It's 2027: ITCy writes the code, I write the jokes. The bugs are still a team ef
 
 ### Come build with me
 
-All my projects are open source, and help is always welcome: issues, ideas, fixes or a full feature. AI-assisted pull requests are welcome too, as long as they come with tests and a clear description. Pick any repo on [Interchouette-ITC](https://github.com/Interchouette-ITC) and say hi.
+Help on any of my open source projects is always welcome: issues, ideas, fixes or a full feature. AI-assisted pull requests are welcome too, as long as they come with tests and a clear description. Pick any repo on [Interchouette-ITC](https://github.com/Interchouette-ITC) and say hi.
