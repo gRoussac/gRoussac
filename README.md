@@ -34,7 +34,6 @@ It's 2027: ITCy writes the code, I write the jokes. The bugs are still a team ef
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
 
-### Find me
+### Come build with me
 
-- 🦉 Company: [Interchouette-ITC](https://github.com/Interchouette-ITC) · [interchouette.net](https://interchouette.net/)
-- 🦀 Rust projects and tools: [rust.contact](https://rust.contact)
+All my projects are open source, and help is always welcome: issues, ideas, fixes or a full feature. AI-assisted pull requests are welcome too, as long as they come with tests and a clear description. Pick any repo on [Interchouette-ITC](https://github.com/Interchouette-ITC) and say hi.
