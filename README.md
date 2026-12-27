@@ -5,7 +5,7 @@
 
 Developer based in the Netherlands, working mainly in **Rust**. I started on an Apple IIe, survived the Windows years, found Debian at university and never left.
 
-I run [Interchouette ITC](https://github.com/Interchouette-ITC), my freelance software studio: Rust-first systems, Wasm, desktop apps, MCP servers and AI tooling. The name is a French pun, *Internet, c'est chouette*: the Internet is a hoot 🦉. Hence [ITCy](https://github.com/Interchouette), our AI owl.
+I run [Interchouette ITC](https://github.com/Interchouette-ITC), my freelance software studio, Rust-first. The name is a French pun, *Internet, c'est chouette*: the Internet is a hoot 🦉. Hence [ITCy](https://github.com/Interchouette), our AI owl.
 
 It's 2027: ITCy writes the code, I write the jokes. The bugs are still a team effort.
 
@@ -13,13 +13,18 @@ It's 2027: ITCy writes the code, I write the jokes. The bugs are still a team ef
 
 ### What I build
 
-| Area | Projects |
-| --- | --- |
-| **Frameworks and web** | [Serenade](https://github.com/Interchouette-ITC/Serenade), a Symfony-oriented Rust application framework · [rangular](https://github.com/Interchouette-ITC/rangular), Angular-shaped templates for Leptos · [rustashop](https://github.com/Interchouette-ITC/rustashop), a Rust commerce API |
-| **Desktop** | [InterQuota](https://github.com/Interchouette-ITC/InterQuota), a GPUI app that tracks AI provider quotas |
-| **AI and MCP tooling** | [itc-memory](https://github.com/Interchouette-ITC/itc-memory), local-first engineering memory with MCP · [codecov-rust-mcp](https://github.com/Interchouette-ITC/codecov-rust-mcp) |
-| **Systems and security** | [InterFire](https://github.com/Interchouette-ITC/InterFire), a Linux-first Rust application firewall |
-| **Casper tooling** | [ceps-rust-ts-client](https://github.com/Interchouette-ITC/ceps-rust-ts-client) · [ceps-rust-api](https://github.com/Interchouette-ITC/ceps-rust-api) · [casper-rust-wasm-sdk](https://github.com/Interchouette-ITC/casper-rust-wasm-sdk) |
+| Project | Area | What it is |
+| --- | --- | --- |
+| [Serenade](https://github.com/Interchouette-ITC/Serenade) | Framework | Symfony-oriented Rust application framework |
+| [rangular](https://github.com/Interchouette-ITC/rangular) | Web | Angular-shaped templates for Leptos |
+| [rustashop](https://github.com/Interchouette-ITC/rustashop) | Commerce | Rust commerce API with Angular and rangular shops |
+| [InterQuota](https://github.com/Interchouette-ITC/InterQuota) | Desktop | GPUI app that tracks AI provider quotas |
+| [itc-memory](https://github.com/Interchouette-ITC/itc-memory) | AI and MCP | Local-first engineering memory with MCP |
+| [codecov-rust-mcp](https://github.com/Interchouette-ITC/codecov-rust-mcp) | AI and MCP | Rust MCP server for the Codecov API |
+| [InterFire](https://github.com/Interchouette-ITC/InterFire) | Security | Linux-first Rust application firewall |
+| [ceps-rust-ts-client](https://github.com/Interchouette-ITC/ceps-rust-ts-client) | Casper | Rust client for Casper CEP tokens (library, CLI, Wasm) |
+| [ceps-rust-api](https://github.com/Interchouette-ITC/ceps-rust-api) | Casper | Actix HTTP API for Casper CEP tokens |
+| [casper-rust-wasm-sdk](https://github.com/Interchouette-ITC/casper-rust-wasm-sdk) | Casper | Rust, Wasm and Python SDK for Casper |
 
 ### Toolbox
 
