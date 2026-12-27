@@ -1,15 +1,15 @@
 ## Hi, Internets 👋 I'm Greg
 
-<img align="right" src="assets/itcy-hoodie.webp" alt="ITCy, the Interchouette owl, in a hoodie at a sticker-covered laptop" width="200" />
+<a href="https://github.com/Interchouette"><img align="right" src="assets/itcy-hoodie.webp" alt="ITCy, the Interchouette owl, in a hoodie at a sticker-covered laptop" width="200" /></a>
 
 
 [![Linkedin](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregoryroussac/)
 
 Developer based in the Netherlands, working mainly in **Rust**. I started on an Apple IIe, survived the Windows years, found Debian at university and never left.
 
-I run [Interchouette ITC](https://github.com/Interchouette-ITC), my freelance software studio: Rust-first systems, Wasm, desktop apps, MCP servers and AI tooling. The name is a French pun, *Internet, c'est chouette*: the Internet is a hoot 🦉. Hence ITCy, the owl on the right.
+I run [Interchouette ITC](https://github.com/Interchouette-ITC), my freelance software studio: Rust-first systems, Wasm, desktop apps, MCP servers and AI tooling. The name is a French pun, *Internet, c'est chouette*: the Internet is a hoot 🦉. Hence [ITCy](https://github.com/Interchouette), our AI owl.
 
-I write the code, ITCy writes the jokes. The bugs are a team effort.
+It's 2027: ITCy writes code too, I write the specs and review the PRs, and we both lose arguments to the borrow checker.
 
 <br clear="right" />
 
