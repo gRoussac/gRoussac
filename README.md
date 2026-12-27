@@ -1,13 +1,17 @@
-## Hi there, I'm Greg 👋
+## Hi, Internets 👋 I'm Greg
 
-<img align="left" src="assets/itcy-hoodie.webp" alt="ITCy, the Interchouette owl, in a hoodie at a sticker-covered laptop" width="200" />
+<img align="right" src="assets/itcy-hoodie.webp" alt="ITCy, the Interchouette owl, in a hoodie at a sticker-covered laptop" width="200" />
 
 
 [![Linkedin](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregoryroussac/)
 
-Developer based in the Netherlands, working mainly in **Rust**, on **Linux** every day. I run [Interchouette ITC](https://github.com/Interchouette-ITC), my freelance software studio: Rust-first systems, Wasm, desktop apps, MCP servers and AI tooling.
+Developer based in the Netherlands, working mainly in **Rust**. I started on an Apple IIe, survived the Windows years, found Debian at university and never left.
 
-<br clear="left" />
+I run [Interchouette ITC](https://github.com/Interchouette-ITC), my freelance software studio: Rust-first systems, Wasm, desktop apps, MCP servers and AI tooling. The name is a French pun, *Internet, c'est chouette*: the Internet is a hoot 🦉. Hence ITCy, the owl on the right.
+
+I write the code, ITCy writes the jokes. The bugs are a team effort.
+
+<br clear="right" />
 
 ### What I build
 
