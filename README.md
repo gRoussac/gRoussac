@@ -1,9 +1,8 @@
 ## Hi, Internets 👋 I'm Greg
 
-<a href="https://github.com/Interchouette"><img align="right" src="assets/itcy-hoodie.webp" alt="ITCy, the Interchouette owl, in a hoodie at a sticker-covered laptop" width="200" /></a>
-
-
 [![Linkedin](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregoryroussac/)
+
+<a href="https://github.com/Interchouette"><img align="right" src="assets/itcy-hoodie.webp" alt="ITCy, the Interchouette owl, in a hoodie at a sticker-covered laptop" width="200" /></a>
 
 Developer based in the Netherlands, working mainly in **Rust**. I started on an Apple IIe, survived the Windows years, found Debian at university and never left.
 
