@@ -1,7 +1,7 @@
 ## Hi, Internets 👋 I'm Greg
 
 [![Linkedin](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregoryroussac/)<br />
-<a href="https://github.com/Interchouette"><img align="right" src="assets/itcy-hoodie.webp" alt="ITCy, the Interchouette owl, in a hoodie at a sticker-covered laptop" width="200" /></a>
+<a href="https://github.com/Interchouette"><img align="right" src="assets/itcy-hoodie-glasses.webp" alt="ITCy, the Interchouette owl, in a hoodie and glasses at a sticker-covered laptop" width="200" /></a>
 
 Developer based in the Netherlands, working mainly in **Rust**. I started on an Apple IIe, survived the Windows years, found Debian at university and never left.
 
@@ -25,6 +25,13 @@ It's 2027: ITCy writes the code, I write the jokes. The bugs are still a team ef
 | [ceps-rust-ts-client](https://github.com/Interchouette-ITC/ceps-rust-ts-client) | Casper | Rust client for Casper CEP tokens (library, CLI, Wasm) |
 | [ceps-rust-api](https://github.com/Interchouette-ITC/ceps-rust-api) | Casper | Actix HTTP API for Casper CEP tokens |
 | [casper-rust-wasm-sdk](https://github.com/Interchouette-ITC/casper-rust-wasm-sdk) | Casper | Rust, Wasm and Python SDK for Casper |
+| [OpenTrading](https://github.com/open-trading-ai/OpenTrading) | Markets | Trading workstation for multi-exchange charting, technical analysis, and AI-assisted workflows |
+| [kms-secp256k1-api](https://github.com/Interchouette-ITC/kms-secp256k1-api) | Security | Rust HTTP API backed by AWS KMS for secp256k1 key generation and signing |
+| [eastsiderepair](https://github.com/Interchouette-ITC/eastsiderepair) | Desktop | Game for learning electronics and GPU board repair (Tauri, Rust and Leptos) |
+| [serenade-rangular-mcp](https://github.com/Interchouette-ITC/serenade-rangular-mcp) | AI and MCP | MCP server for Serenade and rangular |
+| [itcy](https://github.com/Interchouette-ITC/itcy) | AI and MCP | AI operator for Interchouette ITC's LinkedIn and X presence |
+| [casper-deployer](https://github.com/Interchouette-ITC/casper-deployer) | Casper | Deployment tool for Casper |
+| [casper-nctl-2-docker](https://github.com/Interchouette-ITC/casper-nctl-2-docker) | Casper | Casper NCTL 2.0 bundled in Docker |
 
 ### Toolbox
 
