@@ -44,3 +44,7 @@ It's 2027: ITCy writes the code, I write the jokes. The bugs are still a team ef
 ### Come build with me
 
 Help on any of my open source projects is always welcome: issues, ideas, fixes or a full feature. AI-assisted pull requests are welcome too, as long as they come with tests and a clear description. Pick any repo on [Interchouette-ITC](https://github.com/Interchouette-ITC) and say hi.
+
+<p align="center">
+  <img src="assets/itcy-hoodie-standing.webp" alt="ITCy, the Interchouette ITC owl, standing in a hoodie" width="200" />
+</p>
